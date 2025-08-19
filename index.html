@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einfaches Gitter-RPG</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Einfaches Gitter-RPG</h1>
+        <div class="game-area">
+            <canvas id="gameCanvas" width="640" height="640"></canvas>
+            <div class="ui-panel">
+                <div class="stats-box">
+                    <h2>Deine Stats</h2>
+                    <p>Gesundheit: <span id="playerHp"></span></p>
+                    <p>Angriff: <span id="playerAtk"></span></p>
+                    <p>Level: <span id="playerLevel"></span></p>
+                    <p>XP: <span id="playerXP"></span></p>
+                    <p>Inventar: <span id="playerInv"></span></p>
+                </div>
+                <div class="log-box">
+                    <h2>Nachrichtenlog</h2>
+                    <pre id="log-area"></pre>
+                    <div id="questBox" style="margin-top:0.5rem;color:#f6e05e;"></div>
+                </div>
+                <button id="startButton">Spiel starten</button>
+                <div id="messageBox" class="message-box hidden"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
